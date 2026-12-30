@@ -1,6 +1,6 @@
 <div align="center">
 
-[English](README.md) · [简体中文](README.zh-CN.md)
+[English](https://github.com/hefuhai001/hefuhai001/blob/main/README.md) · [简体中文](https://github.com/hefuhai001/hefuhai001/blob/main/README.zh-CN.md)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3200&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+hefuhai+%F0%9F%91%8B;Full-stack+Developer+%C2%B7+AI+Agent+Enthusiast;Turning+ideas+into+things+that+actually+run" alt="hefuhai" />
 
