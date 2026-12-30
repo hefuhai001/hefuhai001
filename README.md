@@ -55,9 +55,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hefuhai001/hefuhai001/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hefuhai001/hefuhai001/output/snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/hefuhai001/hefuhai001/output/snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hefuhai001/hefuhai001/main/assets/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hefuhai001/hefuhai001/main/assets/snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/hefuhai001/hefuhai001/main/assets/snake.svg" />
 </picture>
 
 </div>
